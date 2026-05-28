@@ -13,7 +13,7 @@
     "eslint": "^9.39.1",
     "eslint-config-custom": "workspace:*",
     "prettier": "^3.7.4",
-    "turbo": "^2.6.3",
+    "turbo": "^2.9.14",
     "typescript": "^5.9.3"
   }
 }
